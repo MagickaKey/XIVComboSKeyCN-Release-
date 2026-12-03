@@ -12,14 +12,14 @@
     "RepoUrl": "https://github.com/MagickaKey/XIVComboSKeyCN-Release-",
     "IconUrl": "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/icon.png",
     "ImageUrls": [
-      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/preview-picker.png",
-      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/preview-rotation.png",
-      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/preview-dedicated.png",
-      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/preview-general.png"
+      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/image1.png",
+      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/image2.png",
+      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/image3.png",
+      "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/images/image4.png"
     ],
     "DownloadLinkInstall": "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/releases/0.2.10.41/XIVComboSKeyCN.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/MagickaKey/XIVComboSKeyCN-Release-/main/releases/0.2.10.41/XIVComboSKeyCN.zip",
-    "LastUpdate": 1796330696,
+    "LastUpdate": 1796331774,
     "IsThirdParty": true,
     "IsHide": false,
     "IsTestingExclusive": false,
